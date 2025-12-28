@@ -1,0 +1,7 @@
+
+sources:
+  - name: demo
+    database: TEST_DB
+    schema: TEST_SCHEMA
+    tables:
+      - name: bike
